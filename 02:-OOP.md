@@ -8,13 +8,13 @@
 * Flexibility and Extensibility: Easily adapt and extend the system through inheritance and polymorphism.
 * Simplified Maintenance: Changes and updates are localized to the related class or object, reducing complexity.
 # Core Principles of OOP
-### Abstraction: Focus on essential features and hide unnecessary details. 
+### Abstraction(what to show outside of the object): Focus on essential features and hide unnecessary details. 
 * Presenting a simple interface while hiding the complex implementation.
-### Encapsulation: Bundle data and behavior within a class, controlling access with access modifiers.
+### Encapsulation(grouping attributes and methods): Bundle data and behavior within a class, controlling access with access modifiers.
 * Access control through access modifiers (public, private, protected).
-### Inheritance: Create new classes based on existing ones, fostering code reuse and extensibility.
+### Inheritance(inherit attribute and/or method from parent): Create new classes based on existing ones, fostering code reuse and extensibility.
 * Inheriting properties and methods from the base class.
-### Polymorphism: Provide a common interface for different data types, allowing flexibility and extensibility.
+### Polymorphism(many classes impplement a common interface): Provide a common interface for different data types, allowing flexibility and extensibility.
 * Achieved through method overriding and method overloading.
 ### SOLID Principles
 * S: Single Responsibility Principle - A class should have one, and only one, reason to change, meaning that a class should only have one job or responsibility.
