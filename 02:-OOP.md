@@ -1,4 +1,5 @@
 # What is Object-Oriented Programming?
+![image](https://github.com/idavidov13/TypeScript/assets/118520300/62e78337-a3cd-4a64-8b64-f14c8855b377)
 ### Definition of OOP
 * A programming paradigm that uses objects to organize code and structure applications.
 * Key concepts: classes, objects, inheritance, polymorphism, and encapsulation.
@@ -23,6 +24,7 @@
 * I: Interface Segregation Principle - Clients should not be forced to depend upon interfaces that they do not use, promoting the creation of fine-grained interfaces that are client-specific.
 * D: Dependency Inversion Principle - High-level modules should not depend on low-level modules; both should depend on abstractions. Abstractions should not depend upon details, but details should depend upon abstractions.
 # Classes and Objects
+![image](https://github.com/idavidov13/TypeScript/assets/118520300/10c79d8c-30bf-47b0-9c11-f7291a46d145)
 ### Class
 * A blueprint for creating objects
 * Defines the properties and methods that objects are based on the class will have
