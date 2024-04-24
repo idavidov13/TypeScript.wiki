@@ -26,6 +26,7 @@
 # Classes and Objects
 ![image](https://github.com/idavidov13/TypeScript/assets/118520300/10c79d8c-30bf-47b0-9c11-f7291a46d145)
 ### Class
+[JavaScript Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
 * A blueprint for creating objects
 * Defines the properties and methods that objects are based on the class will have
 * Can have constructors for initializing object properties
