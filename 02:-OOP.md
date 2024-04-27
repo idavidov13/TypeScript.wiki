@@ -11,26 +11,16 @@
 
 
 # Core Principles of OOP
-### Abstraction(what to show outside of the object): Focus on essential features and hide unnecessary details. 
-* Presenting a simple interface while hiding the complex implementation.
-### Encapsulation(grouping attributes and methods): Bundle data and behavior within a class, controlling access with access modifiers.
-* Access control through access modifiers (public, private, protected).
-### Inheritance(inherit attribute and/or method from parent): Create new classes based on existing ones, fostering code reuse and extensibility.
-* Inheriting properties and methods from the base class.
-### Polymorphism(many classes impplement a common interface): Provide a common interface for different data types, allowing flexibility and extensibility.
-* Achieved through method overriding and method overloading.
+### Abstraction
+This principle allows programmers to represent real-world entities as objects in code, hiding their complexity and focusing on the essential features relevant to the problem being solved. By using abstraction, developers can create simplified models of complex systems.
+### Encapsulation
+Encapsulation is the mechanism of bundling data (attributes) and operations (methods) together within a single unit, called a class. This principle helps to achieve separation of concerns, allowing each object to manage its own state and behavior, and restrict access to its internal data.
+### Inheritance
+Inheritance enables the creation of new classes that inherit attributes and methods from existing classes. The new classes, called subclasses, can extend or override the behavior of the parent class (also known as the base or superclass). This promotes code reusability and modularity, as common functionalities can be shared among related classes.
+### Polymorphism
+Polymorphism allows a single interface to represent different types of objects. This enables objects of different classes to be treated as objects of a common superclass, allowing the same code to work with different data types. Polymorphism simplifies code maintenance and enables developers to create more flexible and extensible systems.<br>
+![image](https://github.com/idavidov13/TypeScript/assets/118520300/a4305c57-43d5-4420-805a-170276d35d78)
 
-
-
-
-
-
-### SOLID Principles
-* S: Single Responsibility Principle - A class should have one, and only one, reason to change, meaning that a class should only have one job or responsibility.
-* O: Open/Closed Principle - Objects or entities should be open for extension but closed for modification, which means that the behavior of a module can be extended without modifying its source code.
-* L: Liskov Substitution Principle - Subtypes must be substitutable for their base types without altering the correctness of the program.
-* I: Interface Segregation Principle - Clients should not be forced to depend upon interfaces that they do not use, promoting the creation of fine-grained interfaces that are client-specific.
-* D: Dependency Inversion Principle - High-level modules should not depend on low-level modules; both should depend on abstractions. Abstractions should not depend upon details, but details should depend upon abstractions.
 
 
 
